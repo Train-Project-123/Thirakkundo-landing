@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   title: "Thirakkundo - Smart Railway Companion",
   description: "Real-time geofencing and live train boards for the modern commuter.",
   icons: {
-    icon: "/favicon.ico",
-    apple: "/favicon.ico",
+    icon: "/favicon.png",
+    apple: "/favicon.png",
   },
 };
 
