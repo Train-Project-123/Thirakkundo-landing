@@ -22,7 +22,7 @@ export default function LandingPage() {
           setDownloading(false);
           // VERIFIED DIRECT APK DOWNLOAD LINK (FIXED TYPO)
           const link = document.createElement('a');
-          link.href = 'https://github.com/Train-Project-123/station/releases/download/v1.2/application-140ccbe5-f51c-4d25-af32-5d5e9d2505fc.apk';
+          link.href = 'https://github.com/Train-Project-123/station/releases/download/v1.3/application-8e8365e8-7d33-4be5-9803-9d29087d85cf.apk';
           link.setAttribute('download', 'Thirakkundo.apk');
           document.body.appendChild(link);
           link.click();
@@ -87,7 +87,7 @@ export default function LandingPage() {
                 >
                   {downloading ? `Processing ${progress}%` : "Download Android APK"}
                 </Button>
-                <span className="text-[10px] font-mono font-black uppercase tracking-widest text-indigo-900/60 font-bold tracking-widest">Serial No: THRK-2026-V1.2</span>
+                <span className="text-[10px] font-mono font-black uppercase tracking-widest text-indigo-900/60 font-bold tracking-widest">Serial No: THRK-2026-V1.3</span>
               </div>
             </div>
           </div>
